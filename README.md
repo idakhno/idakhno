@@ -1,5 +1,5 @@
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="550" alt="Ilia Dakhno. Mobile developer. Working on Cuty, an online booking app. iOS, Android, backend."></picture><img src="assets/spacer.svg" width="10" height="1" alt=""><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-mobile-dark.svg"><img src="assets/stack-mobile-light.svg" width="270" alt="Mobile. Flutter, Dart, Kotlin, Java."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="550" alt="Ilia Dakhno. Software Developer. Working on Cuty, an online booking app. iOS, Android, backend."></picture><img src="assets/spacer.svg" width="10" height="1" alt=""><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-mobile-dark.svg"><img src="assets/stack-mobile-light.svg" width="270" alt="Mobile. Flutter, Dart, Kotlin, Java."></picture>
 </p>
 
 <p align="center">
