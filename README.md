@@ -1,11 +1,11 @@
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="550" alt="Ilia Dakhno. Software Developer. Working on Cuty, an online booking app. iOS, Android, backend."></picture><img src="assets/spacer.svg" width="10" height="1" alt=""><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-mobile-dark.svg"><img src="assets/stack-mobile-light.svg" width="270" alt="Mobile. Flutter, Dart, Kotlin, Java."></picture>
-</p>
-
-<p align="center">
+<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="550" alt="Ilia Dakhno. Software developer. Working on Cuty, an online booking app. iOS, Android, backend."></picture><img src="assets/spacer.svg" width="10" height="1" alt=""><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-mobile-dark.svg"><img src="assets/stack-mobile-light.svg" width="270" alt="Mobile. Flutter, Dart, Kotlin, Java."></picture>
+</div>
+<div align="center"><img src="assets/spacer-vertical.svg" width="1" height="12" alt=""></div>
+<div align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-backend-dark.svg"><img src="assets/stack-backend-light.svg" width="270" alt="Backend. Go, PostgreSQL, Redis, Kafka."></picture><img src="assets/spacer.svg" width="10" height="1" alt=""><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-infra-dark.svg"><img src="assets/stack-infra-light.svg" width="270" alt="Infrastructure. Docker, Kubernetes, Prometheus, Grafana."></picture><img src="assets/spacer.svg" width="10" height="1" alt=""><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-gamedev-dark.svg"><img src="assets/stack-gamedev-light.svg" width="270" alt="GameDev. Godot, Unity, Unreal Engine, Blender."></picture>
-</p>
-
-<p align="center">
+</div>
+<div align="center"><img src="assets/spacer-vertical.svg" width="1" height="12" alt=""></div>
+<div align="center">
 <a href="https://t.me/dakhno_ilia"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-telegram-dark.svg"><img src="assets/btn-telegram-light.svg" width="270" alt="Message on Telegram"></picture></a><img src="assets/spacer.svg" width="10" height="1" alt=""><a href="mailto:73265adk@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" width="270" alt="Send an email"></picture></a><img src="assets/spacer.svg" width="10" height="1" alt=""><a href="https://t.me/ilia_dakhno_dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-blog-dark.svg"><img src="assets/btn-blog-light.svg" width="270" alt="Read my dev blog"></picture></a>
-</p>
+</div>
